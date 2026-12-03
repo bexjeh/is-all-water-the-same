@@ -1,7 +1,7 @@
 import { writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const LINE = "No — the H2O is identical; you never taste the water, only the minerals, salt, and regret dissolved in it.";
+const LINE = "No — the same water that floods your house in January is the one you pray for in July.";
 
 if (LINE.length < 1 || LINE.length > 140 || LINE.trim() === "") {
   throw new Error("entry line fails the 1-140 character gate");

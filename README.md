@@ -10,17 +10,18 @@ sama?"](https://make.fun/bounty/u-coral-stork-91-apakah-semua-air-sama-09b3382a)
 
 ## Entry
 
-> No — the H2O is identical; you never taste the water, only the minerals, salt, and regret dissolved in it.
+> No — the same water that floods your house in January is the one you pray for in July.
 
-(106 characters. The line stands alone: no setup, no follow-up.)
+(86 characters. The line stands alone: no setup, no follow-up.)
 
 ## Why this line
 
 The field is full of one idea: same H2O, different fate ("beda nasib") —
-tap water free, bottled water pricey, tears priceless. This line takes the
-opposite cut: the water itself never changes, so what you taste, pay for,
-and cry over was never the water at all — it was always the stuff dissolved
-in it. Same molecule, different excuse.
+tap water free, bottled water pricey, tears priceless; "mineral" appears in
+95 of 372 sampled entries, "nasib" in 90, "keran" in 99. This line takes a
+different cut entirely: the same water flips from curse to prayer with the
+season. In January it floods your house; by July you are praying for it.
+Same molecule, opposite verdict — and the reversal is the joke.
 
 ## How it works
 
